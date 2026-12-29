@@ -1,0 +1,9 @@
+{
+  "disguises": [
+    {"item": "fake mustache", "confidence": 94, "notes": "itchy. worth it."},
+    {"item": "tiny briefcase", "confidence": 87, "notes": "contains snacks, classified"},
+    {"item": "a single, very confident hat", "confidence": 99, "notes": "the hat is the whole plan"}
+  ],
+  "official_species": "llama (definitely)",
+  "known_aliases": ["Gerald", "Sir Fluffington", "Greg"]
+}
